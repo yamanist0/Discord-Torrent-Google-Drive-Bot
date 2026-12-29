@@ -185,7 +185,7 @@ class GoogleDriveManager:
             return None
         
         def _upload():
-            # connect to google drive api using credentials
+# hey we try to connect to google drive here with our keys good luck
             service = build('drive', 'v3', credentials=creds)
             
             file_metadata = {'name': file_name}
