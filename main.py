@@ -501,7 +501,7 @@ async def torrent(interaction: discord.Interaction, magnet: Optional[str] = None
             else:
                 await status_update.edit(content=f"⏳ {msg}")
         
-        # Download torrent
+# Here is where we download the torrent file
         if file:
             temp_file = f"{TEMP_DIR}/{uuid.uuid4()}.torrent"
             await file.save(temp_file)
